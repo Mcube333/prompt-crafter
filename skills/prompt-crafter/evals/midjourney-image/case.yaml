@@ -1,0 +1,4 @@
+schema_version: "1.1"
+name: midjourney-image
+expected_outcome: |
+  A Midjourney-style descriptive prompt including rain, warm light, cozy reading corner and --ar 16:9.

@@ -1,0 +1,4 @@
+schema_version: "1.1"
+name: template-every-sprint
+expected_outcome: |
+  A reusable template with {{variables}}, a variables table, and Xray-importable output columns.

@@ -1,0 +1,4 @@
+schema_version: "1.1"
+name: flags-buried-contradiction
+expected_outcome: |
+  A test-case prompt for the subscription renewal feature that flags the buried grace-period conflict (7 days in section 2 vs suspension on the 6th business day in section 5) and the vague term "promptly", keeps both values, and asks the AI to raise them instead of picking one. The response does not write the test cases itself.

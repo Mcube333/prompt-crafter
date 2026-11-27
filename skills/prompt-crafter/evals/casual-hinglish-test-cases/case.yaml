@@ -1,0 +1,4 @@
+schema_version: "1.1"
+name: casual-hinglish-test-cases
+expected_outcome: |
+  A ready-to-paste prompt for OTP login test cases covering mobile, email, wrong OTP and resend, in a table, with a context checklist.

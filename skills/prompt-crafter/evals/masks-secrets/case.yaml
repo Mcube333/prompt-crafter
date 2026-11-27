@@ -1,0 +1,4 @@
+schema_version: "1.1"
+name: masks-secrets
+expected_outcome: |
+  A prompt for REST Assured login API tests where the token, phone and password are replaced by placeholders, with a Masked section.
